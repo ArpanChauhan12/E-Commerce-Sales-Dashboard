@@ -1,0 +1,130 @@
+# E-Commerce Sales Dashboard
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+
+A dynamic and interactive **E-Commerce Sales Dashboard** built with **Microsoft Power BI**, providing deep insights into sales performance, profit trends, customer behavior, and payment patterns across multiple Indian states.
+
+---
+
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](./Predict.png)
+
+---
+
+## Overview
+
+This dashboard delivers a comprehensive view of e-commerce business performance through visually rich and interactive charts. It enables stakeholders to monitor KPIs, identify top-performing regions and customers, and make data-driven decisions with ease.
+
+---
+
+## Key Features
+
+- **KPI Summary Cards** — Instant visibility into total Amount (438K), Quantity (5.6K), Profit (37K), and AOV (121K)
+- **Quarterly Filters** — Slice data by Qtr 1 through Qtr 4 for time-based analysis
+- **State-Level Filter** — Drill down into specific states (e.g., Andhra Pradesh, Bihar)
+- **Profit & Amount by State** — Horizontal bar chart comparing profit and sales across top states
+- **Category Breakdown** — Donut chart showing quantity distribution: Clothing (63%), Electronics (21%), Furniture (17%)
+- **Monthly Profit Trend** — Bar chart revealing month-over-month profit fluctuations, including loss months (shown in red)
+- **Top Customers** — Bar chart identifying highest-value customers by sales amount
+- **Payment Mode Distribution** — Donut chart breaking down transactions: COD (44%), UPI (21%), Debit (13%), Credit (12%), EMI (10%)
+- **Sub-Category Profit** — Horizontal bar chart highlighting top-performing sub-categories like Printers, Bookcases, and Sarees
+
+---
+
+## Project Structure
+
+```
+ E-Commerce-Sales-Dashboard
+ ┣ E-Commerce_Sales_Dashboard.pbix   # Power BI dashboard file
+ ┣ Predict.png                        # Dashboard preview image
+ ┗ README.md                          # Project documentation
+```
+
+---
+
+## Tools & Technologies
+
+| Tool | Purpose |
+|------|---------|
+| Microsoft Power BI Desktop | Dashboard development & visualization |
+| DAX (Data Analysis Expressions) | Custom measures and calculated columns |
+| Power Query | Data transformation and cleaning |
+
+---
+
+## Dashboard Highlights
+
+### KPIs at a Glance
+| Metric | Value |
+|--------|-------|
+| Sum of Amount | 438K |
+| Sum of Quantity | 5.6K |
+| Sum of Profit | 37K |
+| Sum of AOV | 121K |
+
+### Top States by Sales
+- Madhya Pradesh
+- Uttar Pradesh
+- Maharashtra
+- Delhi
+- Bihar
+
+### Sales by Category
+- Clothing — **63%**
+- Electronics — **21%**
+- Furniture — **17%**
+
+### Payment Mode Preference
+- COD — **44%**
+- UPI — **21%**
+- Debit Card — **13%**
+- Credit Card — **12%**
+- EMI — **10%**
+
+---
+
+## Getting Started
+
+### Prerequisites
+- [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free download)
+
+### Steps to Run
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/E-Commerce-Sales-Dashboard.git
+   ```
+
+2. **Open Power BI Desktop**
+
+3. **Load the dashboard file**
+   - Go to `File` → `Open report` → Browse to `E-Commerce_Sales_Dashboard.pbix`
+
+4. **Explore & Interact**
+   - Use the quarter buttons (Qtr 1–4) to filter by time period
+   - Click on state buttons to filter by region
+   - Hover over charts for detailed tooltips
+
+---
+
+## Insights You Can Derive
+
+- Which states generate the most revenue and profit
+- Monthly profit trends and loss-making periods
+- Most popular product categories and sub-categories
+- Customer purchasing patterns and top buyers
+- Preferred payment methods among customers
+
+---
+
+## Acknowledgements
+
+- Data visualization powered by **Microsoft Power BI**
+- Dashboard design inspired by modern dark-themed analytics UIs
+
+---
+
+**If you found this project helpful, please give it a star!**
